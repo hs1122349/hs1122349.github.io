@@ -891,6 +891,91 @@ body.hs-theme {
   margin-top: 10px !important;
 }
 
+/* ---------- About page (personal profile) ---------- */
+.hs-site .hs-serif {
+  font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  font-weight: 600;
+}
+
+.hs-site h1.hs-serif {
+  font-size: clamp(2.6rem, 6vw, 4rem);
+  letter-spacing: -0.01em;
+}
+
+.hs-page-hero .hs-lede.hs-serif {
+  font-size: 1.35rem;
+  font-weight: 400;
+  max-width: 34rem;
+}
+
+.hs-about-text {
+  max-width: 38rem;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.hs-about-text p {
+  margin: 0 0 22px;
+}
+
+.hs-about-text a {
+  color: var(--hs-navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--hs-teal);
+  text-underline-offset: 3px;
+}
+
+.hs-site h2.hs-about-h2 {
+  margin: 56px 0 8px;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--hs-muted);
+}
+
+.hs-langs {
+  list-style: none;
+  margin: 0 0 56px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 28px 24px;
+  border-top: 2px solid var(--hs-navy);
+  padding-top: 28px;
+}
+
+.hs-lang-name {
+  display: block;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.25;
+  color: var(--hs-navy);
+}
+
+.hs-lang-name[lang="ko"] {
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+  font-weight: 500;
+}
+
+.hs-lang-name[lang="ar"] {
+  font-family: 'Geeza Pro', 'Noto Naskh Arabic', 'Segoe UI', serif;
+  font-weight: 500;
+}
+
+.hs-lang-level {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: var(--hs-muted);
+}
+
+.hs-about-quotes {
+  max-width: 720px;
+  margin: 56px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 720px) {
   .hs-h1 { font-size: 2.2rem; }
