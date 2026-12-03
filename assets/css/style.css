@@ -769,6 +769,21 @@ body.hs-theme {
   transform: translateY(-2px);
 }
 
+/* Return button lives in the header, next to the name */
+.hs-nav-brand {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.hs-nav .hs-home-return {
+  margin: 0;
+  padding: 6px 16px;
+  font-size: 0.82rem;
+  box-shadow: none;
+}
+
 /* ---------- Contact buttons (small square icon + label) ---------- */
 .hs-contact-buttons {
   display: flex;
